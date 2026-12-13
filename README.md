@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Wirakon Wongsarat 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Deep+Learning+%26+Computer+Vision;Always+learning+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Deep+Learning+%26+Computer+Vision;Building+Flutter+%26+Web+apps;Always+learning+something+new" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -23,6 +23,27 @@ I am a passionate **Computer Science** student and developer born in **2005**, b
 - 📱 **Building:** Mobile applications using **Flutter & Dart** and interactive web systems.
 - 💡 **Interests:** Exploring Edge-AI, automation, and robust software architectures.
 - 📍 **Location:** Nan, Thailand 🇹🇭
+
+---
+
+### 📌 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/wongsarat7006-lang/Final-Project_Steel-Testing-">
+    <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=wongsarat7006-lang&repo=Final-Project_Steel-Testing-&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/wongsarat7006-lang/TaskSplit02">
+    <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=wongsarat7006-lang&repo=TaskSplit02&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/wongsarat7006-lang/Activation-Function">
+    <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=wongsarat7006-lang&repo=Activation-Function&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/wongsarat7006-lang/Pose-Estimation-">
+    <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=wongsarat7006-lang&repo=Pose-Estimation-&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 
 ---
 
@@ -69,6 +90,10 @@ I am a passionate **Computer Science** student and developer born in **2005**, b
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=wongsarat7006-lang&theme=tokyo-night&hide_border=true" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=wongsarat7006-lang&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 ---
