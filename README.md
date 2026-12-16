@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mch/giphy.gif" width="400"/>
-</p>
-
-<p align="center">
   <a href="mailto:wongsarat7006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Nan,_Thailand-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white"/>
   <img src="https://komarev.com/ghpvc/?username=wongsarat7006-lang&color=blueviolet&style=for-the-badge" alt="profile views"/>
